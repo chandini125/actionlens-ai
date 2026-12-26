@@ -1,13 +1,16 @@
 from __future__ import annotations
 
 import json
+import os
 import sqlite3
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-DB_PATH = Path(__file__).resolve().parent / "actionlens.db"
+_DEFAULT_DB_PATH = Path(__file__).resolve().parent / "actionlens.db"
+DB_PATH = Path(os.getenv("DB_PATH", str(_DEFAULT_DB_PATH))).expanduser()
+DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 
 def utc_now_iso() -> str:

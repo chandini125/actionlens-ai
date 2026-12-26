@@ -26,8 +26,9 @@
         </a>
 
         <nav class="landing-links" id="landingLinks" aria-label="Primary navigation">
-          <a href="#features">Features</a>
+          <a href="#problem">Why ActionLens</a>
           <a href="#categories">Use Cases</a>
+          <a href="#features">Features</a>
           <a href="#how-it-works">How It Works</a>
           <button type="button" class="btn btn-outline-light btn-sm" id="navSignInBtn" data-action="open-auth" data-auth-mode="login">
             Sign In
@@ -54,24 +55,24 @@
           <div class="hero-copy">
             <span class="eyebrow-badge">
               <span class="badge-dot"></span>
-              AI Document Intelligence
+              AI Document &amp; Message Intelligence
             </span>
-            <h1>Turn complex documents into <span class="gold-gradient-text">verified action.</span></h1>
+            <h1>Don't just understand information. <span class="gold-gradient-text">Know exactly what to do next.</span></h1>
             <p class="hero-subtitle">
-              Upload any PDF or paste an announcement—internships, jobs, scholarships, college circulars, or government schemes. ActionLens extracts deadlines, eligibility, required documents, page-backed evidence, and a personalized checklist in seconds.
+              Important deadlines, conditions, and required steps are often buried inside long PDFs, work emails, WhatsApp messages, and web notices. ActionLens turns everyday documents and selected text into verified facts, supporting quotes, and a trackable action list—without copying and pasting into a generic chatbot.
             </p>
             <div class="hero-actions">
               <button type="button" class="btn btn-gold btn-lg" data-action="open-dashboard" data-section="analyze">
                 Analyze a Document <span aria-hidden="true">→</span>
               </button>
               <button type="button" class="btn btn-outline-light btn-lg" data-action="open-dashboard" data-section="overview">
-                Open Dashboard
+                Open Workspace
               </button>
             </div>
             <div class="hero-trust">
-              <div class="trust-item"><span class="trust-check">✓</span> Page-referenced evidence</div>
-              <div class="trust-item"><span class="trust-check">✓</span> Gemini AI &amp; safe fallback</div>
-              <div class="trust-item"><span class="trust-check">✓</span> SQLite &amp; PWA ready</div>
+              <div class="trust-item"><span class="trust-check">✓</span> Right-click &amp; analyze in Chrome</div>
+              <div class="trust-item"><span class="trust-check">✓</span> Verbatim quotes &amp; page refs</div>
+              <div class="trust-item"><span class="trust-check">✓</span> Web, Ubuntu Desktop &amp; Android</div>
             </div>
           </div>
 
@@ -82,54 +83,87 @@
               </div>
               <div class="logo-showcase-meta">
                 <div>
-                  <span class="meta-label">TRUSTED EXTRACTION</span>
-                  <strong>Every claim linked to its source page</strong>
+                  <span class="meta-label">EVERYDAY CLARITY</span>
+                  <strong>From long text to verified next steps</strong>
                 </div>
-                <span class="meta-chip">Verified</span>
+                <span class="meta-chip">Actionable</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- CATEGORIES -->
+      <!-- PROBLEM -> SOLUTION & BENEFITS -->
+      <section class="landing-section hero-matched-band-alt" id="problem">
+        <div class="landing-container">
+          <div class="section-heading centered light-heading reveal">
+            <span class="eyebrow-gold">THE PROBLEM &amp; SOLUTION</span>
+            <h2>Long messages hide what matters most</h2>
+            <p>Whether it is a 10-page policy PDF, a dense email thread, or a long WhatsApp update, critical deadlines, eligibility rules, and warnings get lost in the noise.</p>
+          </div>
+
+          <div class="problem-solution-grid">
+            <article class="feature-card problem-card">
+              <div class="feature-badge">THE CHALLENGE</div>
+              <h3>Information overload &amp; copy-paste friction</h3>
+              <ul class="landing-bullet-list">
+                <li>Key dates, fees, and conditions are buried mid-paragraph.</li>
+                <li>Copying long text into ChatGPT or generic chatbots loses structure and mixes chats.</li>
+                <li>Generic summaries don't give you trackable tasks or verifiable proof.</li>
+              </ul>
+            </article>
+
+            <article class="feature-card solution-card">
+              <div class="feature-badge">THE ACTIONLENS WAY</div>
+              <h3>Instant structure, proof, and execution</h3>
+              <ul class="landing-bullet-list">
+                <li>Right-click any selected text, upload a PDF, or share from mobile in one step.</li>
+                <li>Every deadline, requirement, and warning is backed by a verbatim quote or page number.</li>
+                <li>Action items are saved in your personal workspace so you can track and revisit them anytime.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- USE CASES -->
       <section class="landing-section hero-matched-band" id="categories">
         <div class="landing-container">
           <div class="section-heading centered light-heading reveal">
-            <span class="eyebrow-gold">BUILT FOR EVERY NOTICE</span>
-            <h2>One workspace for every important document</h2>
-            <p>ActionLens automatically detects the document category and adapts its extraction cleanly.</p>
+            <span class="eyebrow-gold">BUILT FOR EVERYDAY LIFE</span>
+            <h2>One workspace for every important notice</h2>
+            <p>Designed for professionals, citizens, teams, and students—ActionLens adapts to any document or message.</p>
           </div>
           <div class="category-grid">
             <article class="cat-card">
-              <div class="cat-icon">IN</div>
-              <h3>Internships</h3>
-              <p>Capture CGPA cutoffs, stipend notes, resume rules, and application portals.</p>
+              <div class="cat-icon">EM</div>
+              <h3>Work Emails &amp; Memos</h3>
+              <p>Turn long project threads, HR updates, and client requests into clear responsibilities and due dates.</p>
             </article>
             <article class="cat-card">
-              <div class="cat-icon">JB</div>
-              <h3>Jobs &amp; Careers</h3>
-              <p>Track hiring rounds, role requirements, and submission deadlines clearly.</p>
+              <div class="cat-icon">PL</div>
+              <h3>Policies, Bills &amp; Contracts</h3>
+              <p>Spot renewal deadlines, cancellation rules, fees, and fine-print conditions before they catch you off guard.</p>
             </article>
             <article class="cat-card">
-              <div class="cat-icon">SC</div>
-              <h3>Scholarships</h3>
-              <p>Never miss income certificates, bonafide proofs, or verification windows.</p>
-            </article>
-            <article class="cat-card">
-              <div class="cat-icon">CC</div>
-              <h3>College Circulars</h3>
-              <p>Decode exam notices, attendance rules, fee dates, and HOD instructions.</p>
+              <div class="cat-icon">WA</div>
+              <h3>WhatsApp &amp; Web Updates</h3>
+              <p>Distill long community announcements, travel advisories, and event messages into exact next steps.</p>
             </article>
             <article class="cat-card">
               <div class="cat-icon">GS</div>
-              <h3>Government Schemes</h3>
-              <p>Distill lengthy policy PDFs into plain eligibility rules and required proofs.</p>
+              <h3>Government &amp; Public Schemes</h3>
+              <p>Extract eligibility rules, required IDs, submission portals, and verification windows in plain language.</p>
             </article>
             <article class="cat-card">
-              <div class="cat-icon">EX</div>
-              <h3>Exams &amp; Events</h3>
-              <p>Organize timetables, hackathon rules, registration steps, and key dates.</p>
+              <div class="cat-icon">JB</div>
+              <h3>Jobs &amp; Internships</h3>
+              <p>Capture role criteria, required documents, application steps, and interview timelines accurately.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">ED</div>
+              <h3>Scholarships &amp; Circulars</h3>
+              <p>Never miss income proofs, attendance rules, exam registration dates, or mandatory forms.</p>
             </article>
           </div>
         </div>
@@ -145,33 +179,33 @@
           <div class="feature-grid">
             <article class="feature-card">
               <div class="feature-badge">01</div>
-              <h3>Structured Intelligence</h3>
-              <p>Automatically separates deadlines, eligibility criteria, required documents, instructions, and important conditions.</p>
+              <h3>Right-Click &amp; Analyze Anywhere</h3>
+              <p>Select text on Gmail, WhatsApp Web, or any website, right-click, and choose <strong>Analyze with ActionLens</strong>—no manual copying into ChatGPT.</p>
             </article>
             <article class="feature-card">
               <div class="feature-badge">02</div>
-              <h3>Evidence-Backed Answers</h3>
-              <p>Click any page badge to inspect the exact extracted page text and verbatim quote behind every insight.</p>
+              <h3>PDF &amp; Long-Text Intelligence</h3>
+              <p>Upload PDFs or paste long notices. ActionLens extracts deadlines, eligibility, required documents, instructions, and warnings.</p>
             </article>
             <article class="feature-card">
               <div class="feature-badge">03</div>
-              <h3>Actionable Task List</h3>
-              <p>Automatically extract prioritized next steps and track completion right inside your analysis results.</p>
+              <h3>Evidence-Backed Answers</h3>
+              <p>Every insight includes a supporting quotation from the source—plus clickable page references for multi-page PDFs.</p>
             </article>
             <article class="feature-card">
               <div class="feature-badge">04</div>
-              <h3>Grounded AI Assistant</h3>
-              <p>Ask follow-up questions about any saved document and receive concise answers cited back to the source page.</p>
+              <h3>Actionable Task Management</h3>
+              <p>Convert instructions into tasks right inside Analysis Results: add, edit, filter, sort by deadline, and mark completed.</p>
             </article>
             <article class="feature-card">
               <div class="feature-badge">05</div>
-              <h3>Persistent SQLite Library</h3>
-              <p>Every analyzed document, checklist task, and Q&amp;A thread is stored locally so nothing disappears on refresh.</p>
+              <h3>Document-Grounded AI Assistant</h3>
+              <p>Ask follow-up questions about your selected document and get answers strictly grounded in that file—never mixed with unrelated docs.</p>
             </article>
             <article class="feature-card">
               <div class="feature-badge">06</div>
-              <h3>Share to ActionLens (PWA)</h3>
-              <p>Install ActionLens on desktop or mobile and share PDFs or notice text straight into your workspace.</p>
+              <h3>Persistent Personal Workspace</h3>
+              <p>Sign in to save every analyzed document, task, and chat thread securely in your account so you can search and revisit anytime.</p>
             </article>
           </div>
         </div>
@@ -181,33 +215,33 @@
       <section class="landing-section navy-band" id="how-it-works">
         <div class="landing-container">
           <div class="section-heading centered light-heading">
-            <span class="eyebrow-gold">SIMPLE WORKFLOW</span>
-            <h2>From PDF overload to clear execution in 3 steps</h2>
+            <span class="eyebrow-gold">GET STARTED IN SECONDS</span>
+            <h2>From information overload to clear execution in 3 steps</h2>
           </div>
           <div class="steps-grid">
             <article class="step-card">
               <span class="step-num">1</span>
-              <h3>Upload or paste</h3>
-              <p>Drop a PDF (up to 12 MB), paste an announcement, or try a built-in sample notice.</p>
+              <h3>Capture from anywhere</h3>
+              <p>Upload a PDF or paste text on the web, right-click text with our Chrome Extension, open PDFs on Ubuntu Desktop, or share on Android.</p>
             </article>
             <article class="step-card">
               <span class="step-num">2</span>
               <h3>Verify extracted facts</h3>
-              <p>Review structured categories alongside original page references and quote verification badges.</p>
+              <p>Review structured deadlines, eligibility, requirements, and warnings alongside verbatim supporting quotes and page references.</p>
             </article>
             <article class="step-card">
               <span class="step-num">3</span>
-              <h3>Complete your checklist</h3>
-              <p>Track priorities, check off completed tasks, ask follow-up questions, and export your plan.</p>
+              <h3>Track tasks &amp; ask AI</h3>
+              <p>Check off action items inside Analysis Results, ask follow-up questions in AI Assistant, and revisit saved documents anytime.</p>
             </article>
           </div>
           <div class="cta-banner">
             <div>
-              <h3>Ready to turn your next notice into action?</h3>
-              <p>Launch the ActionLens workspace and analyze your first document now.</p>
+              <h3>Don't just understand information. Know exactly what to do next.</h3>
+              <p>Create your free account or sign in to start analyzing your documents and messages.</p>
             </div>
             <button type="button" class="btn btn-gold btn-lg" data-action="open-dashboard" data-section="analyze">
-              Launch ActionLens <span aria-hidden="true">→</span>
+              Get Started <span aria-hidden="true">→</span>
             </button>
           </div>
         </div>
@@ -218,7 +252,7 @@
       <div class="landing-container footer-inner">
         <div class="footer-brand">
           <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-footer" width="32" height="32">
-          <span><strong>Action<span class="gold-text">Lens</span></strong> · From information overload to actionable intelligence.</span>
+          <span><strong>Action<span class="gold-text">Lens</span></strong> · Don't just understand information. Know exactly what to do next.</span>
         </div>
       </div>
     </footer>
@@ -780,6 +814,6 @@
   <!-- Toast -->
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>

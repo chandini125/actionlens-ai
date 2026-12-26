@@ -1,9 +1,9 @@
-const CACHE_NAME = "actionlens-shell-v10";
+const CACHE_NAME = "actionlens-shell-v11";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./style.css?v=10",
-  "./script.js?v=10",
+  "./script.js?v=11",
   "./manifest.json",
   "./assets/logo.jpeg",
 ];

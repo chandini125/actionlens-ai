@@ -5,6 +5,10 @@ services:
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
+    disk:
+      name: actionlens-data
+      mountPath: /data
+      sizeGB: 1
     envVars:
       - key: GEMINI_API_KEY
         sync: false
@@ -12,5 +16,9 @@ services:
         value: gemini-3.5-flash-lite
       - key: AUTH_SECRET
         generateValue: true
+      - key: DB_PATH
+        value: /data/actionlens.db
+      - key: UPLOAD_DIR
+        value: /data/uploads
       - key: ALLOWED_ORIGINS
         value: https://localhost,capacitor://localhost

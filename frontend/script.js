@@ -10,15 +10,17 @@ function resolveInitialApiBase() {
   if (window.ACTIONLENS_CONFIG && window.ACTIONLENS_CONFIG.apiBase) {
     return String(window.ACTIONLENS_CONFIG.apiBase).trim().replace(/\/+$/, "");
   }
-  const { protocol, hostname, port } = window.location;
-  if ((protocol === "http:" || protocol === "https:") && (port === "8000" || window.location.pathname.startsWith("/app"))) {
-    return window.location.origin;
-  }
   if (isCapacitorNative()) {
     return "";
   }
-  if (hostname && hostname !== "127.0.0.1" && hostname !== "localhost" && protocol.startsWith("http")) {
-    return `${protocol}//${hostname}:8000`;
+  const { protocol, hostname, port } = window.location;
+  // Local separate static server (e.g., python3 -m http.server 5500) -> local FastAPI :8000
+  if ((hostname === "127.0.0.1" || hostname === "localhost") && port && port !== "8000") {
+    return `http://${hostname}:8000`;
+  }
+  // Same-origin deployment (Vercel proxy /api/* or FastAPI /app/)
+  if (protocol === "http:" || protocol === "https:") {
+    return window.location.origin;
   }
   return "http://127.0.0.1:8000";
 }
