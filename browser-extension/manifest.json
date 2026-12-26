@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "ActionLens — Analyze Selected Text, Emails & Web Pages",
+  "version": "1.0.0",
+  "description": "Send selected text, Gmail emails, WhatsApp Web messages, or web pages directly to your local ActionLens workspace only when you click.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Analyze with ActionLens",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icons/logo.jpeg"
+    }
+  },
+  "icons": {
+    "128": "icons/logo.jpeg"
+  }
+}

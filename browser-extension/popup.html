@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ActionLens</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 16px;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: #0D1B2A;
+      color: #F4EFE4;
+    }
+    .head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .head img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid rgba(214, 177, 108, 0.45);
+      object-fit: contain;
+    }
+    .head h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .head h1 span { color: #D6B16C; }
+    .head small {
+      display: block;
+      font-size: 11px;
+      color: #9FB0C4;
+    }
+    p.desc {
+      font-size: 12px;
+      line-height: 1.45;
+      color: #C9D4E0;
+      margin: 0 0 12px;
+    }
+    .btn {
+      width: 100%;
+      border: 0;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      background: linear-gradient(135deg, #E2C17F 0%, #D6B16C 60%, #B8934A 100%);
+      color: #0D1B2A;
+    }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-ghost {
+      margin-top: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #E2E8F0;
+      border: 1px solid rgba(214, 177, 108, 0.30);
+    }
+    .status {
+      margin-top: 10px;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: #D6B16C;
+      min-height: 16px;
+    }
+    .status.error { color: #F87171; }
+    .privacy {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(214, 177, 108, 0.18);
+      font-size: 10.5px;
+      color: #8EA3BB;
+    }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <img src="icons/logo.jpeg" alt="ActionLens logo">
+    <div>
+      <h1>Action<span>Lens</span></h1>
+      <small>On-demand analysis</small>
+    </div>
+  </div>
+  <p class="desc">
+    Analyzes selected text, your currently open Gmail email, selected WhatsApp Web messages, or readable page text.
+  </p>
+  <button id="analyzeBtn" class="btn" type="button">Analyze with ActionLens</button>
+  <button id="openWorkspaceBtn" class="btn btn-ghost" type="button">Open Workspace</button>
+  <div id="status" class="status" role="status"></div>
+  <div class="privacy">
+    Privacy: Content is only sent to your local ActionLens backend when you click. No background tracking or API keys here.
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

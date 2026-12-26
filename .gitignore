@@ -1,0 +1,44 @@
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SQLite databases & backups
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.db.bak*
+*.bak*
+
+# Uploaded user files & logs
+uploads/
+backend/uploads/
+*.log
+
+# Node, Electron, Capacitor & build outputs
+node_modules/
+dist/
+release/
+electron-app/build/
+mobile-android/www/
+
+# Android generated build files & local SDK config
+mobile-android/android/.gradle/
+mobile-android/android/build/
+mobile-android/android/app/build/
+mobile-android/android/local.properties
+*.apk
+*.aab
+
+# OS artifacts
+.DS_Store

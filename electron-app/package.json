@@ -1,0 +1,13 @@
+{
+  "name": "actionlens-desktop",
+  "version": "1.0.0",
+  "description": "ActionLens — AI Document Intelligence Desktop Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:deb": "bash build-deb.sh"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

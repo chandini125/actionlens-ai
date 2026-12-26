@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14283D">
+  <meta name="description" content="ActionLens turns internships, jobs, scholarships, college circulars, government schemes, and PDFs into evidence-backed action checklists.">
+  <title>ActionLens — Turn Information Into Verified Action</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+  <link rel="apple-touch-icon" href="assets/logo.jpeg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body class="view-landing">
+
+  <!-- ===================== LANDING PAGE VIEW ===================== -->
+  <div id="landingView" class="landing-shell">
+    <header class="landing-nav">
+      <div class="landing-container landing-nav-inner">
+        <a href="#top" class="landing-brand" data-action="go-landing">
+          <img src="assets/logo.jpeg" alt="ActionLens official logo" class="logo-img logo-nav" width="40" height="40">
+          <span class="brand-wordmark">Action<span class="gold-text">Lens</span></span>
+        </a>
+
+        <nav class="landing-links" id="landingLinks" aria-label="Primary navigation">
+          <a href="#features">Features</a>
+          <a href="#categories">Use Cases</a>
+          <a href="#how-it-works">How It Works</a>
+          <button type="button" class="btn btn-outline-light btn-sm" id="navSignInBtn" data-action="open-auth" data-auth-mode="login">
+            Sign In
+          </button>
+          <button type="button" class="btn btn-gold btn-sm" id="navSignUpBtn" data-action="open-auth" data-auth-mode="signup">
+            Sign Up
+          </button>
+          <button type="button" class="btn btn-gold btn-sm" id="navWorkspaceBtn" data-action="open-dashboard" data-section="overview" hidden>
+            Open Workspace
+          </button>
+        </nav>
+
+        <button type="button" class="mobile-menu-btn landing-menu-btn" id="landingMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero-section">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="landing-container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow-badge">
+              <span class="badge-dot"></span>
+              AI Document Intelligence
+            </span>
+            <h1>Turn complex documents into <span class="gold-gradient-text">verified action.</span></h1>
+            <p class="hero-subtitle">
+              Upload any PDF or paste an announcement—internships, jobs, scholarships, college circulars, or government schemes. ActionLens extracts deadlines, eligibility, required documents, page-backed evidence, and a personalized checklist in seconds.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold btn-lg" data-action="open-dashboard" data-section="analyze">
+                Analyze a Document <span aria-hidden="true">→</span>
+              </button>
+              <button type="button" class="btn btn-outline-light btn-lg" data-action="open-dashboard" data-section="overview">
+                Open Dashboard
+              </button>
+            </div>
+            <div class="hero-trust">
+              <div class="trust-item"><span class="trust-check">✓</span> Page-referenced evidence</div>
+              <div class="trust-item"><span class="trust-check">✓</span> Gemini AI &amp; safe fallback</div>
+              <div class="trust-item"><span class="trust-check">✓</span> SQLite &amp; PWA ready</div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="logo-showcase-card">
+              <div class="logo-showcase-ring">
+                <img src="assets/logo.jpeg" alt="ActionLens Official Brand Logo" class="logo-img logo-hero" width="380" height="380">
+              </div>
+              <div class="logo-showcase-meta">
+                <div>
+                  <span class="meta-label">TRUSTED EXTRACTION</span>
+                  <strong>Every claim linked to its source page</strong>
+                </div>
+                <span class="meta-chip">Verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="landing-section hero-matched-band" id="categories">
+        <div class="landing-container">
+          <div class="section-heading centered light-heading reveal">
+            <span class="eyebrow-gold">BUILT FOR EVERY NOTICE</span>
+            <h2>One workspace for every important document</h2>
+            <p>ActionLens automatically detects the document category and adapts its extraction cleanly.</p>
+          </div>
+          <div class="category-grid">
+            <article class="cat-card">
+              <div class="cat-icon">IN</div>
+              <h3>Internships</h3>
+              <p>Capture CGPA cutoffs, stipend notes, resume rules, and application portals.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">JB</div>
+              <h3>Jobs &amp; Careers</h3>
+              <p>Track hiring rounds, role requirements, and submission deadlines clearly.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">SC</div>
+              <h3>Scholarships</h3>
+              <p>Never miss income certificates, bonafide proofs, or verification windows.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">CC</div>
+              <h3>College Circulars</h3>
+              <p>Decode exam notices, attendance rules, fee dates, and HOD instructions.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">GS</div>
+              <h3>Government Schemes</h3>
+              <p>Distill lengthy policy PDFs into plain eligibility rules and required proofs.</p>
+            </article>
+            <article class="cat-card">
+              <div class="cat-icon">EX</div>
+              <h3>Exams &amp; Events</h3>
+              <p>Organize timetables, hackathon rules, registration steps, and key dates.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="landing-section hero-matched-band-alt" id="features">
+        <div class="landing-container">
+          <div class="section-heading light-heading reveal">
+            <span class="eyebrow-gold">CORE CAPABILITIES</span>
+            <h2>Engineered to prevent missed deadlines and guesswork</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-badge">01</div>
+              <h3>Structured Intelligence</h3>
+              <p>Automatically separates deadlines, eligibility criteria, required documents, instructions, and important conditions.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-badge">02</div>
+              <h3>Evidence-Backed Answers</h3>
+              <p>Click any page badge to inspect the exact extracted page text and verbatim quote behind every insight.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-badge">03</div>
+              <h3>Actionable Task List</h3>
+              <p>Automatically extract prioritized next steps and track completion right inside your analysis results.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-badge">04</div>
+              <h3>Grounded AI Assistant</h3>
+              <p>Ask follow-up questions about any saved document and receive concise answers cited back to the source page.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-badge">05</div>
+              <h3>Persistent SQLite Library</h3>
+              <p>Every analyzed document, checklist task, and Q&amp;A thread is stored locally so nothing disappears on refresh.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-badge">06</div>
+              <h3>Share to ActionLens (PWA)</h3>
+              <p>Install ActionLens on desktop or mobile and share PDFs or notice text straight into your workspace.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="landing-section navy-band" id="how-it-works">
+        <div class="landing-container">
+          <div class="section-heading centered light-heading">
+            <span class="eyebrow-gold">SIMPLE WORKFLOW</span>
+            <h2>From PDF overload to clear execution in 3 steps</h2>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-num">1</span>
+              <h3>Upload or paste</h3>
+              <p>Drop a PDF (up to 12 MB), paste an announcement, or try a built-in sample notice.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">2</span>
+              <h3>Verify extracted facts</h3>
+              <p>Review structured categories alongside original page references and quote verification badges.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">3</span>
+              <h3>Complete your checklist</h3>
+              <p>Track priorities, check off completed tasks, ask follow-up questions, and export your plan.</p>
+            </article>
+          </div>
+          <div class="cta-banner">
+            <div>
+              <h3>Ready to turn your next notice into action?</h3>
+              <p>Launch the ActionLens workspace and analyze your first document now.</p>
+            </div>
+            <button type="button" class="btn btn-gold btn-lg" data-action="open-dashboard" data-section="analyze">
+              Launch ActionLens <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="landing-footer">
+      <div class="landing-container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-footer" width="32" height="32">
+          <span><strong>Action<span class="gold-text">Lens</span></strong> · From information overload to actionable intelligence.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================== DASHBOARD WORKSPACE VIEW ===================== -->
+  <div id="dashboardView" class="dashboard-shell" hidden>
+    <!-- Mobile Top Bar -->
+    <header class="mobile-header">
+      <button type="button" class="hamburger-btn" id="sidebarToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#landing" class="mobile-brand" data-action="go-landing">
+        <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-mobile" width="34" height="34">
+        <span>Action<span class="gold-text">Lens</span></span>
+      </a>
+      <button type="button" class="btn btn-gold btn-xs" data-nav="analyze">+ Analyze</button>
+    </header>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+      <div class="sidebar-brand-row">
+        <button type="button" class="sidebar-brand" data-action="go-landing" title="Back to Landing Page">
+          <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-sidebar" width="44" height="44">
+          <div class="sidebar-brand-text">
+            <span class="brand-name">Action<span class="gold-text">Lens</span></span>
+            <small>Document Intelligence</small>
+          </div>
+        </button>
+        <button type="button" class="sidebar-close-btn" id="sidebarClose" aria-label="Close navigation menu">×</button>
+      </div>
+
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="sidebar-nav">
+        <button type="button" class="nav-item active" data-nav="overview">
+          <span class="nav-icon" aria-hidden="true">▦</span>
+          <span class="nav-text">Overview</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="analyze">
+          <span class="nav-icon" aria-hidden="true">＋</span>
+          <span class="nav-text">Analyze Document</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="results">
+          <span class="nav-icon" aria-hidden="true">◈</span>
+          <span class="nav-text">Analysis Results</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="documents">
+          <span class="nav-icon" aria-hidden="true">▤</span>
+          <span class="nav-text">My Documents</span>
+          <span class="nav-badge nav-badge-subtle" id="navDocBadge">0</span>
+        </button>
+        <button type="button" class="nav-item" data-nav="assistant">
+          <span class="nav-icon" aria-hidden="true">?</span>
+          <span class="nav-text">AI Assistant</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+      <button type="button" class="nav-item" id="openShareModalBtn">
+        <span class="nav-icon" aria-hidden="true">↗</span>
+        <span class="nav-text">Open / Share PWA</span>
+      </button>
+
+      <div class="sidebar-bottom">
+        <div class="avatar" id="sidebarAvatar" aria-hidden="true">AL</div>
+        <div class="sidebar-user">
+          <b id="sidebarUsername">My workspace</b>
+          <small id="sidebarModeLabel">Checking API…</small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <span class="eyebrow" id="pageEyebrow">YOUR INFORMATION, ORGANIZED</span>
+          <h1 id="pageTitle">Turn information into action.</h1>
+          <p id="pageSubtitle">Understand documents, verify what matters, and execute your next step.</p>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="status-pill" id="apiStatusPill" title="Configure backend server URL">
+            <span class="status-dot" id="statusDot"></span>
+            <span id="statusText">Connecting…</span>
+          </button>
+          <button type="button" class="btn btn-gold btn-sm" data-nav="analyze">+ New Analysis</button>
+
+          <div class="profile-menu-wrap" id="profileMenuWrap" hidden>
+            <button type="button" class="profile-avatar-btn" id="profileAvatarBtn" aria-haspopup="true" aria-expanded="false" title="Account menu">
+              <span id="profileInitial">U</span>
+            </button>
+            <div class="profile-dropdown" id="profileDropdown" hidden role="menu">
+              <div class="profile-dropdown-head">
+                <div class="profile-dropdown-avatar" id="profileDropdownInitial">U</div>
+                <div class="profile-dropdown-info">
+                  <strong id="profileDropdownUsername">User</strong>
+                  <small id="profileDropdownEmail">user@example.com</small>
+                </div>
+              </div>
+              <div class="profile-dropdown-divider"></div>
+              <button type="button" class="profile-dropdown-item" id="myAccountBtn" role="menuitem">
+                <span>My Account</span>
+              </button>
+              <button type="button" class="profile-dropdown-item danger" id="signOutBtn" role="menuitem">
+                <span>Sign Out</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- KPI Stats -->
+      <section class="stats" id="statsSection" aria-label="Workspace statistics">
+        <article class="stat-card">
+          <div class="stat-top"><span>Documents saved</span><span class="stat-glyph">▤</span></div>
+          <strong id="docCount">0</strong>
+          <small>Stored in SQLite</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Deadlines found</span><span class="stat-glyph">◷</span></div>
+          <strong id="deadlineCount">0</strong>
+          <small>Extracted across documents</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Action tasks</span><span class="stat-glyph">✓</span></div>
+          <strong id="actionCount">0</strong>
+          <small id="actionSubtext">0 pending · 0 completed</small>
+        </article>
+        <article class="stat-card">
+          <div class="stat-top"><span>Questions answered</span><span class="stat-glyph">?</span></div>
+          <strong id="qaCount">0</strong>
+          <small>Evidence-backed Q&amp;A</small>
+        </article>
+      </section>
+
+      <!-- ========== PANEL: UPLOAD & ANALYZE ========== -->
+      <section class="panel" id="panel-analyze" data-panel="analyze">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">START HERE</span>
+            <h2>Analyze a document</h2>
+            <p>Upload a PDF or paste any notice, email, or message to extract verified dates, eligibility, documents, and next steps.</p>
+          </div>
+        </div>
+
+        <div class="upload-grid">
+          <label class="dropzone" id="dropzone" for="pdfFile">
+            <div class="upload-icon" aria-hidden="true">↑</div>
+            <b id="dropzoneTitle">Drop your PDF here</b>
+            <small id="dropzoneSubtitle">or click to browse · PDF up to 12 MB</small>
+            <input id="pdfFile" type="file" accept="application/pdf,.pdf">
+          </label>
+
+          <div class="pastebox">
+            <div class="paste-header">
+              <label for="pastedText">Or paste document text</label>
+              <input id="pasteFilename" type="text" class="inline-input" placeholder="Optional title (e.g. Summer Internship)">
+            </div>
+            <textarea id="pastedText" placeholder="Paste an email, WhatsApp message, web article, internship notice, scholarship circular, or government scheme..."></textarea>
+
+            <div class="sample-bar">
+              <span class="sample-label">Try sample:</span>
+              <button type="button" class="chip-btn" data-sample="internship">Internship</button>
+              <button type="button" class="chip-btn" data-sample="scholarship">Scholarship</button>
+              <button type="button" class="chip-btn" data-sample="circular">Circular</button>
+            </div>
+
+            <div class="paste-actions">
+              <button type="button" id="analyzeText" class="btn btn-gold">Analyze pasted text →</button>
+              <button type="button" id="clearPasteBtn" class="btn btn-ghost">Clear</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+      </section>
+
+      <!-- ========== PANEL: ANALYSIS RESULTS ========== -->
+      <section class="panel" id="panel-results" data-panel="results">
+        <div class="section-head results-head">
+          <div>
+            <div class="badge-row">
+              <span class="eyebrow">DOCUMENT INTELLIGENCE</span>
+              <span class="category-badge" id="docCategoryBadge" hidden>Other</span>
+              <span class="source-badge" id="docSourceBadge" hidden>PDF</span>
+              <span class="mode-badge" id="docModeBadge" hidden>Rule-based</span>
+            </div>
+            <h2 id="resultDocTitle">Analysis results</h2>
+            <p id="resultDocMeta">Upload or select a document to view structured intelligence and page-backed evidence.</p>
+          </div>
+          <div class="head-buttons">
+            <button type="button" class="btn btn-outline-dark btn-sm" id="copyChecklistBtn" disabled>Copy Checklist</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="downloadReportBtn" disabled>Export Report</button>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="deleteActiveDocBtn" disabled>Delete</button>
+          </div>
+        </div>
+
+        <div class="summary-banner" id="summaryBanner">
+          <span class="summary-label">SUMMARY</span>
+          <p id="docSummary">No document analyzed yet. Upload a PDF, paste text, or choose a document from My Documents.</p>
+        </div>
+
+        <div class="result-grid">
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot gold"></span> Deadlines &amp; Dates</h3>
+              <span class="count-pill" id="countDeadlines">0</span>
+            </div>
+            <ul id="deadlines" class="evidence-list"><li class="muted">Not mentioned in the provided content.</li></ul>
+          </article>
+
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot navy"></span> Eligibility &amp; Conditions</h3>
+              <span class="count-pill" id="countEligibility">0</span>
+            </div>
+            <ul id="eligibility" class="evidence-list"><li class="muted">Not mentioned in the provided content.</li></ul>
+          </article>
+
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot gold"></span> Required Documents</h3>
+              <span class="count-pill" id="countRequirements">0</span>
+            </div>
+            <ul id="requirements" class="evidence-list"><li class="muted">Not mentioned in the provided content.</li></ul>
+          </article>
+
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot navy"></span> Instructions &amp; Responsibilities</h3>
+              <span class="count-pill" id="countInstructions">0</span>
+            </div>
+            <ul id="instructions" class="evidence-list"><li class="muted">Not mentioned in the provided content.</li></ul>
+          </article>
+
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot warn"></span> Important Warnings</h3>
+              <span class="count-pill" id="countConditions">0</span>
+            </div>
+            <ul id="conditions" class="evidence-list"><li class="muted">Not mentioned in the provided content.</li></ul>
+          </article>
+
+          <article class="result-card">
+            <div class="card-head">
+              <h3><span class="card-dot emerald"></span> Suggested Actions</h3>
+              <span class="count-pill" id="countActions">0</span>
+            </div>
+            <div class="inline-task-controls" id="inlineTaskControls" hidden>
+              <div class="filter-tabs" role="tablist">
+                <button type="button" class="filter-tab active" data-inline-task-filter="all">All</button>
+                <button type="button" class="filter-tab" data-inline-task-filter="pending">Pending</button>
+                <button type="button" class="filter-tab" data-inline-task-filter="completed">Completed</button>
+              </div>
+              <select id="inlineTaskSort" class="select-control select-sm" aria-label="Sort tasks">
+                <option value="default">Sort: Priority</option>
+                <option value="deadline">Sort: Deadline</option>
+              </select>
+            </div>
+            <form id="inlineAddTaskForm" class="inline-add-task-form" hidden>
+              <input id="inlineNewTaskTitle" type="text" placeholder="Add a task for this document…" required>
+              <select id="inlineNewTaskPriority" class="select-control select-sm" aria-label="Task priority">
+                <option value="high">High</option>
+                <option value="medium" selected>Medium</option>
+                <option value="low">Low</option>
+              </select>
+              <input id="inlineNewTaskDue" type="text" class="due-input-sm" placeholder="Due date (optional)">
+              <button type="submit" class="btn btn-gold btn-xs">+ Add</button>
+            </form>
+            <ul id="actions" class="evidence-list"><li class="muted">Not mentioned in the document.</li></ul>
+          </article>
+        </div>
+
+        <div class="notice" id="notice">
+          Analysis will appear here after you upload a document or paste text. Always verify extracted details against the original source.
+        </div>
+
+        <div class="inline-qa-box">
+          <div class="inline-qa-head">
+            <h3>Quick document question</h3>
+            <button type="button" class="text-link-navy" data-nav="assistant">Open full AI Assistant →</button>
+          </div>
+          <div class="ask-row">
+            <input id="question" type="text" placeholder="Ask a question about this document (e.g. What is the last date to apply?)">
+            <button type="button" id="askButton" class="btn btn-navy">Ask</button>
+          </div>
+          <div id="answer" class="answer-box" hidden></div>
+        </div>
+      </section>
+
+      <!-- ========== PANEL: MY DOCUMENTS ========== -->
+      <section class="panel" id="panel-documents" data-panel="documents">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">SQLITE LIBRARY</span>
+            <h2>My saved documents</h2>
+            <p>Search, filter, reopen, or remove your previously analyzed documents.</p>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" data-nav="analyze">+ Analyze New</button>
+        </div>
+
+        <div class="library-toolbar">
+          <input id="docSearchInput" type="search" class="search-input" placeholder="Search by title, filename, or summary…">
+          <select id="docCategoryFilter" class="select-control" aria-label="Filter by category">
+            <option value="">All categories</option>
+            <option value="Internship">Internship</option>
+            <option value="Job">Job</option>
+            <option value="Scholarship">Scholarship</option>
+            <option value="College Circular">College Circular</option>
+            <option value="Government Scheme">Government Scheme</option>
+            <option value="Academic / Exam">Academic / Exam</option>
+            <option value="Event / Hackathon">Event / Hackathon</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div id="allDocsGrid" class="docs-grid">
+          <div class="empty-state">Your document library is empty.</div>
+        </div>
+      </section>
+
+      <!-- ========== PANEL: AI ASSISTANT ========== -->
+      <section class="panel assistant-panel" id="panel-assistant" data-panel="assistant">
+        <div class="section-head assistant-head">
+          <div>
+            <span class="eyebrow">DOCUMENT-AWARE CHATBOT</span>
+            <h2>AI Document Assistant</h2>
+            <p>Chat with the currently selected document. Every answer is grounded strictly in its content with supporting evidence.</p>
+          </div>
+          <select id="assistantDocSelect" class="select-control" aria-label="Choose document for chat">
+            <option value="">Select a document…</option>
+          </select>
+        </div>
+
+        <div class="assistant-context-bar" id="assistantContextBar">
+          <span class="context-dot"></span>
+          <span id="assistantContextLabel">No document selected — choose one above or analyze a new document.</span>
+        </div>
+
+        <div class="prompt-chips">
+          <button type="button" class="chip-btn" data-prompt="Summarize the main purpose and key takeaways.">Summarize</button>
+          <button type="button" class="chip-btn" data-prompt="What are the exact deadlines or dates mentioned?">Deadlines?</button>
+          <button type="button" class="chip-btn" data-prompt="What are the eligibility criteria and conditions?">Eligibility?</button>
+          <button type="button" class="chip-btn" data-prompt="Which documents or items do I need to prepare?">Required docs?</button>
+          <button type="button" class="chip-btn" data-prompt="What are the instructions and important warnings?">Instructions &amp; warnings</button>
+        </div>
+
+        <div id="chatHistory" class="chat-history">
+          <div class="empty-state">Select or analyze a document above to start chatting with it.</div>
+        </div>
+
+        <form id="assistantForm" class="ask-row chat-composer">
+          <input id="assistantInput" type="text" placeholder="Ask a follow-up question about this document…" autocomplete="off">
+          <button type="submit" id="assistantSendBtn" class="btn btn-gold">Send →</button>
+        </form>
+      </section>
+
+      <footer class="workspace-footer">
+        <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-footer-mini" width="20" height="20">
+        <span>ActionLens</span> <span>·</span> From information overload to actionable intelligence.
+      </footer>
+    </main>
+  </div>
+
+  <!-- ===================== EVIDENCE SOURCE MODAL ===================== -->
+  <div id="evidenceModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="evidenceModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">VERIFIED SOURCE</span>
+          <h3 id="evidenceModalTitle">Page Reference</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="evidenceModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="evidence-quote-banner" id="evidenceQuoteBanner" hidden>
+          <span class="meta-label">MATCHED EXCERPT</span>
+          <blockquote id="evidenceQuoteText"></blockquote>
+        </div>
+        <div class="source-page-box">
+          <span class="meta-label" id="evidencePageMeta">EXTRACTED PAGE TEXT</span>
+          <pre id="evidencePageContent"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== PWA SHARE MODAL ===================== -->
+  <div id="shareModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">PWA &amp; SHARING</span>
+          <h3 id="shareModalTitle">Open in / Share to ActionLens</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="shareModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body share-modal-body">
+        <div class="share-logo-row">
+          <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-modal" width="64" height="64">
+          <div>
+            <h4>Install ActionLens as an app</h4>
+            <p>Access your workspace in one tap and receive shared PDFs or notices directly from your device share sheet.</p>
+          </div>
+        </div>
+        <button type="button" id="installPwaBtn" class="btn btn-gold" hidden>Install ActionLens App</button>
+        <div class="share-info-grid">
+          <div class="share-info-card">
+            <b>Desktop (Chrome / Edge)</b>
+            <p>Serve from <code>http://127.0.0.1:8000/app/</code> and click the Install icon in the address bar.</p>
+          </div>
+          <div class="share-info-card">
+            <b>Mobile Share Target</b>
+            <p>Once installed over HTTPS or localhost, choose <strong>ActionLens</strong> from the Share menu for PDFs and links.</p>
+          </div>
+        </div>
+        <div class="share-endpoint-note">
+          <span>Web Share Target endpoint:</span>
+          <code>POST /api/share-target</code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== BACKEND SERVER MODAL (ANDROID / REMOTE) ===================== -->
+  <div id="backendModal" class="modal-overlay modal-overlay-top" hidden role="dialog" aria-modal="true" aria-labelledby="backendModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">SERVER CONNECTION</span>
+          <h3 id="backendModalTitle">Server Settings</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="backendModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body share-modal-body">
+        <p style="margin:0;font-size:13px;color:var(--ink-muted)">
+          Enter your active <strong>HTTPS</strong> ActionLens backend URL (for example your current tunnel or deployed server). Desktop uses <code>http://127.0.0.1:8000</code> by default.
+        </p>
+        <form id="backendConfigForm" class="backend-config-form">
+          <label class="auth-field">
+            <span>Backend URL</span>
+            <input id="backendUrlInput" type="url" inputmode="url" autocomplete="off" placeholder="https://your-actionlens-backend.example.com" required>
+          </label>
+          <div id="backendConfigStatus" class="message" style="margin-top:0" role="status"></div>
+          <div class="backend-btn-row">
+            <button type="button" id="testBackendBtn" class="btn btn-outline-dark btn-sm">Test Connection</button>
+            <button type="submit" id="saveBackendBtn" class="btn btn-gold btn-sm">Save</button>
+            <button type="button" id="resetBackendUrlBtn" class="btn btn-ghost btn-sm">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== AUTHENTICATION MODAL (SIGN IN / SIGN UP) ===================== -->
+  <div id="authModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card auth-modal-card">
+      <div class="modal-header">
+        <div class="auth-header-brand">
+          <img src="assets/logo.jpeg" alt="ActionLens logo" class="logo-img logo-mobile" width="34" height="34">
+          <div>
+            <span class="eyebrow">ACTIONLENS ACCOUNT</span>
+            <h3 id="authModalTitle">Sign In to ActionLens</h3>
+          </div>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="authModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" id="tabSignIn" data-auth-tab="login">Sign In</button>
+          <button type="button" class="auth-tab" id="tabSignUp" data-auth-tab="signup">Sign Up</button>
+        </div>
+
+        <p class="auth-prompt-note" id="authPromptNote" hidden></p>
+
+        <!-- Sign In Form -->
+        <form id="signInForm" class="auth-form">
+          <label class="auth-field">
+            <span>Email or Username</span>
+            <input id="loginIdentifier" type="text" autocomplete="username" placeholder="Enter your email or username" required>
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <div class="password-input-wrap">
+              <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+              <button type="button" class="pw-toggle-btn" data-toggle-pw="loginPassword" aria-label="Show password">Show</button>
+            </div>
+          </label>
+          <div id="loginMessage" class="message" role="alert"></div>
+          <button type="submit" id="loginSubmitBtn" class="btn btn-gold auth-submit-btn">Sign In →</button>
+          <p class="auth-switch-hint">
+            New to ActionLens?
+            <button type="button" class="text-link-navy" data-auth-tab="signup">Create an account</button>
+          </p>
+        </form>
+
+        <!-- Sign Up Form -->
+        <form id="signUpForm" class="auth-form" hidden>
+          <label class="auth-field">
+            <span>Username</span>
+            <input id="signupUsername" type="text" autocomplete="username" placeholder="e.g. Chandini" minlength="3" maxlength="32" required>
+          </label>
+          <label class="auth-field">
+            <span>Email address</span>
+            <input id="signupEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label class="auth-field">
+            <span>Password</span>
+            <div class="password-input-wrap">
+              <input id="signupPassword" type="password" autocomplete="new-password" placeholder="Min 8 chars, include a letter & number" minlength="8" maxlength="128" required>
+              <button type="button" class="pw-toggle-pw" data-toggle-pw="signupPassword" aria-label="Show password">Show</button>
+            </div>
+          </label>
+          <div id="signupMessage" class="message" role="alert"></div>
+          <button type="submit" id="signupSubmitBtn" class="btn btn-gold auth-submit-btn">Create Account →</button>
+          <p class="auth-switch-hint">
+            Already have an account?
+            <button type="button" class="text-link-navy" data-auth-tab="login">Sign In</button>
+          </p>
+        </form>
+
+        <div class="auth-server-bar">
+          <div class="auth-server-info">
+            <span class="auth-server-label">Backend Server</span>
+            <code id="authCurrentServerUrl">Not configured</code>
+          </div>
+          <button type="button" id="openServerSettingsFromAuthBtn" class="btn btn-outline-dark btn-xs">Server Settings</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MY ACCOUNT MODAL ===================== -->
+  <div id="accountModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+    <div class="modal-card" style="max-width:460px">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">PROFILE</span>
+          <h3 id="accountModalTitle">My Account</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="accountModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-body share-modal-body">
+        <div class="account-summary-row">
+          <div class="profile-dropdown-avatar" id="accountModalInitial" style="width:48px;height:48px;font-size:19px">U</div>
+          <div>
+            <strong id="accountModalUsername" style="font-size:16px;color:var(--navy)">User</strong>
+            <div id="accountModalEmail" style="font-size:13px;color:var(--ink-muted)">user@example.com</div>
+            <div id="accountModalJoined" style="font-size:11.5px;color:var(--ink-subtle);margin-top:2px"></div>
+          </div>
+        </div>
+        <button type="button" id="accountModalSignOutBtn" class="btn btn-danger-outline btn-sm">Sign Out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js?v=10"></script>
+</body>
+</html>

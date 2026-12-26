@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ActionLens
+GenericName=AI Document Intelligence
+Comment=Open a PDF in ActionLens to extract eligibility, deadlines, required documents, evidence, and action checklists
+Exec=@EXEC_PYTHON@ @EXEC_HANDLER@ %F
+Icon=@ICON_PATH@
+Terminal=false
+Categories=Office;
+MimeType=application/pdf;
+Keywords=PDF;AI;Checklist;Deadline;ActionLens;Analyze;
+NoDisplay=false
+StartupNotify=true

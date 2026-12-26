@@ -1,0 +1,35 @@
+{
+  "name": "ActionLens — Document Intelligence",
+  "short_name": "ActionLens",
+  "description": "Turn PDFs, notices, circulars, scholarships, internships, and schemes into verified, actionable checklists.",
+  "start_url": "./?view=dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#14283D",
+  "background_color": "#0D1B2A",
+  "icons": [
+    {
+      "src": "assets/logo.jpeg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "share_target": {
+    "action": "/api/share-target",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "document",
+          "accept": ["application/pdf", ".pdf"]
+        }
+      ]
+    }
+  }
+}
